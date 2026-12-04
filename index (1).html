@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esther Durojaye | Infrastructure/DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Esther Blessing Durojaye, an Infrastructure/DevOps engineer in Lagos, Nigeria. Terraform, Ansible, AWS, Azure and Kubernetes projects.">
+  <meta property="og:title" content="Esther Durojaye | Infrastructure/DevOps Engineer">
+  <meta property="og:description" content="Cloud infrastructure and automation: Terraform, Ansible, AWS, Azure and Kubernetes projects.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A101C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A101C'/%3E%3Cpath d='M18 20h14M18 32h10M18 44h14M18 20v24' stroke='%235BA8FF' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='32' r='6' fill='%2338C793'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a class="logo" href="#top" aria-label="Esther Durojaye, back to top">ED</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="availability"><span class="dot" aria-hidden="true"></span>Open to remote and contract roles</p>
+        <h1 class="name" aria-label="Esther Durojaye">
+          <span class="name-line" data-wave>Esther</span>
+          <span class="name-line" data-wave>Durojaye</span>
+        </h1>
+        <p class="role">Infrastructure/DevOps Engineer</p>
+        <p class="lede">I build and automate cloud infrastructure on AWS and Azure with Terraform and Ansible, and I'm taking it to Kubernetes.</p>
+        <p class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn" href="https://drive.google.com/file/d/11Ybg-eXlyuJkWPxD9m0JP8z-ctsnvpep/view?usp=drive_link" target="_blank" rel="noopener">Download résumé</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-text">
+          <h2 id="about-title">About</h2>
+          <p>I'm an Infrastructure/DevOps engineer based in Lagos. I started in IT support in 2022 and moved through cloud administration into infrastructure engineering, where I run servers, networks and Microsoft 365 for real users.</p>
+          <p>Now I'm building the automation side: Terraform and Ansible for repeatable environments, and Kubernetes for running workloads at scale.</p>
+          <p>Before IT, I studied Physics with Electronics. My final project characterised a 350W monocrystalline solar panel for a 1.5kW mobile inverter.</p>
+        </div>
+        <dl class="facts">
+          <div class="fact"><dt>Location</dt><dd>Lagos, Nigeria</dd></div>
+          <div class="fact"><dt>Focus</dt><dd>Cloud infrastructure and automation</dd></div>
+          <div class="fact"><dt>Clouds</dt><dd>AWS, Azure</dd></div>
+          <div class="fact"><dt>Education</dt><dd>HND Physics with Electronics, Distinction (3.7/4.0)</dd></div>
+          <div class="fact"><dt>Volunteering</dt><dd>Be My Eyes, since 2020</dd></div>
+          <div class="fact"><dt>Availability</dt><dd>Remote, freelance and contract</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-intro">Each project shows the stages I built, laid out like a CI/CD workflow. Stages still running are the ones I'm working on now.</p>
+
+        <div class="runs">
+
+          <!-- TrendNest -->
+          <article class="run" data-final="progress">
+            <header class="run-head">
+              <p class="repo">durojayeesther090-rgb / <strong>trendnest-platform</strong></p>
+              <p class="badge is-progress" data-badge>In progress</p>
+            </header>
+            <h3>TrendNest: production-grade Kubernetes on EKS</h3>
+            <p class="run-desc">A multi-environment Amazon EKS platform built with Terraform, with Spot autoscaling, GitOps delivery, service level objectives and chaos tests.</p>
+            <ol class="pipeline" aria-label="Project stages">
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">State bucket</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Dev VPC</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-running" data-final="running"><span class="state" aria-hidden="true"></span><span class="stage-name">EKS cluster</span><span class="sr"> in progress</span></li>
+              <li class="conn" aria-hidden="true"><span></span></li>
+              <li class="stage is-queued" data-final="queued"><span class="state" aria-hidden="true"></span><span class="stage-name">Karpenter</span><span class="sr"> queued</span></li>
+              <li class="conn" aria-hidden="true"><span></span></li>
+              <li class="stage is-queued" data-final="queued"><span class="state" aria-hidden="true"></span><span class="stage-name">ArgoCD</span><span class="sr"> queued</span></li>
+              <li class="conn" aria-hidden="true"><span></span></li>
+              <li class="stage is-queued" data-final="queued"><span class="state" aria-hidden="true"></span><span class="stage-name">SLOs and chaos tests</span><span class="sr"> queued</span></li>
+            </ol>
+            <p class="log" data-log>› Running EKS cluster…</p>
+            <footer class="run-foot">
+              <ul class="tags">
+                <li class="tag">Terraform</li><li class="tag">AWS EKS</li><li class="tag">Karpenter</li><li class="tag">ArgoCD</li>
+              </ul>
+              <div class="run-actions">
+                <button class="replay" type="button" data-replay>Replay</button>
+                <a class="run-link" href="https://github.com/durojayeesther090-rgb/trendnest-platform" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Drupal HA -->
+          <article class="run" data-final="progress">
+            <header class="run-head">
+              <p class="repo">durojayeesther090-rgb / <strong>drupal-ha-platform</strong></p>
+              <p class="badge is-progress" data-badge>In progress</p>
+            </header>
+            <h3>Drupal high-availability platform</h3>
+            <p class="run-desc">Drupal spread across multiple AWS availability zones. Terraform builds the infrastructure and Ansible configures it.</p>
+            <ol class="pipeline" aria-label="Project stages">
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Terraform</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Ansible</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-running" data-final="running"><span class="state" aria-hidden="true"></span><span class="stage-name">Containers</span><span class="sr"> in progress</span></li>
+              <li class="conn" aria-hidden="true"><span></span></li>
+              <li class="stage is-queued" data-final="queued"><span class="state" aria-hidden="true"></span><span class="stage-name">CI/CD</span><span class="sr"> queued</span></li>
+              <li class="conn" aria-hidden="true"><span></span></li>
+              <li class="stage is-queued" data-final="queued"><span class="state" aria-hidden="true"></span><span class="stage-name">Monitoring</span><span class="sr"> queued</span></li>
+            </ol>
+            <p class="log" data-log>› Running Containers…</p>
+            <footer class="run-foot">
+              <ul class="tags">
+                <li class="tag">Terraform</li><li class="tag">Ansible</li><li class="tag">AWS</li>
+              </ul>
+              <div class="run-actions">
+                <button class="replay" type="button" data-replay>Replay</button>
+                <a class="run-link" href="https://github.com/durojayeesther090-rgb/drupal-ha-platform" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </footer>
+          </article>
+
+          <!-- E-commerce -->
+          <article class="run" data-final="success">
+            <header class="run-head">
+              <p class="repo">durojayeesther090-rgb / <strong>prestashop-aws-deployment</strong></p>
+              <p class="badge is-success" data-badge>Complete</p>
+            </header>
+            <h3>Highly available e-commerce platform</h3>
+            <p class="run-desc">A PrestaShop online store deployed on AWS and designed to keep serving customers when a component fails.</p>
+            <ol class="pipeline" aria-label="Project stages">
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Network</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Servers</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">PrestaShop</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">High availability</span><span class="sr"> passed</span></li>
+            </ol>
+            <p class="log" data-log>✓ All stages passed</p>
+            <footer class="run-foot">
+              <ul class="tags">
+                <li class="tag">AWS</li><li class="tag">PrestaShop</li><li class="tag">High availability</li>
+              </ul>
+              <div class="run-actions">
+                <button class="replay" type="button" data-replay>Replay</button>
+                <a class="run-link" href="https://github.com/durojayeesther090-rgb/prestashop-aws-deployment" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Azure -->
+          <article class="run" data-final="success">
+            <header class="run-head">
+              <p class="repo">durojayeesther090-rgb / <strong>Secure-Multi-Tier-Enterprise-Infrastructure-</strong></p>
+              <p class="badge is-success" data-badge>Complete</p>
+            </header>
+            <h3>Secure multi-tier infrastructure on Azure</h3>
+            <p class="run-desc">A virtual network with separate web, app and database tiers, isolated by network security groups, with a load-balanced web tier.</p>
+            <ol class="pipeline" aria-label="Project stages">
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Virtual network</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Subnets and NSGs</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Load balancer</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Connectivity tests</span><span class="sr"> passed</span></li>
+            </ol>
+            <p class="log" data-log>✓ All stages passed</p>
+            <footer class="run-foot">
+              <ul class="tags">
+                <li class="tag">Azure</li><li class="tag">VNet</li><li class="tag">NSG</li><li class="tag">Load balancer</li><li class="tag">Network Watcher</li>
+              </ul>
+              <div class="run-actions">
+                <button class="replay" type="button" data-replay>Replay</button>
+                <a class="run-link" href="https://github.com/durojayeesther090-rgb/Secure-Multi-Tier-Enterprise-Infrastructure-" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </footer>
+          </article>
+
+          <!-- RDP -->
+          <article class="run" data-final="success">
+            <header class="run-head">
+              <p class="repo">AWS EC2 / <strong>Windows Server</strong></p>
+              <p class="badge is-success" data-badge>Complete</p>
+            </header>
+            <h3>Secure RDP for 10 users, no VPN</h3>
+            <p class="run-desc">A self-hosted Headscale mesh on AWS EC2 gives ten users private access to a hardened Windows Server.</p>
+            <ol class="pipeline" aria-label="Project stages">
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Headscale server</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">HTTPS with Caddy</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Mesh RDP login</span><span class="sr"> passed</span></li>
+              <li class="conn is-filled" aria-hidden="true"><span></span></li>
+              <li class="stage is-success" data-final="success"><span class="state" aria-hidden="true"></span><span class="stage-name">Lockdown</span><span class="sr"> passed</span></li>
+            </ol>
+            <p class="log" data-log>✓ All stages passed</p>
+            <footer class="run-foot">
+              <ul class="tags">
+                <li class="tag">Headscale</li><li class="tag">AWS EC2</li><li class="tag">Windows Server</li><li class="tag">NLA</li>
+              </ul>
+              <div class="run-actions">
+                <button class="replay" type="button" data-replay>Replay</button>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Experience</h2>
+        <ol class="history">
+          <li class="commit commit-head">
+            <h3>DevOps Engineer Intern</h3>
+            <p class="where">Bincom Dev Center</p>
+            <p class="when">November 2026 to present</p>
+            <p>A DevOps engineering internship, alongside the platform projects above.</p>
+          </li>
+          <li class="commit">
+            <h3>Infrastructure Engineer</h3>
+            <p class="where">Huafa Forestry</p>
+            <p class="when">2026</p>
+            <ul>
+              <li>Kept enterprise infrastructure (servers, networks, virtualization and storage) available 99%+ of the time across corporate and field locations.</li>
+              <li>Administered Windows and Linux servers and core network services: AD, DNS, DHCP, VLANs, routing, switching and firewalls.</li>
+              <li>Added monitoring, backup, recovery and security controls that cut infrastructure-related downtime by 40%.</li>
+            </ul>
+          </li>
+          <li class="commit">
+            <h3>Cloud Support Engineer</h3>
+            <p class="where">Elizabeth Chambers</p>
+            <p class="when">2024 to 2025</p>
+            <ul>
+              <li>Ran Microsoft 365 (Exchange Online, Teams, SharePoint) at 99%+ uptime.</li>
+              <li>Managed users, groups and permissions in Active Directory, enforcing RBAC and least privilege.</li>
+            </ul>
+          </li>
+          <li class="commit">
+            <h3>IT Support Specialist</h3>
+            <p class="where">El-Shaddai Communications</p>
+            <p class="when">2022 to 2024</p>
+            <ul>
+              <li>Fixed DNS, DHCP and network connectivity problems, cutting average incident resolution time by 30%.</li>
+              <li>Reduced unplanned downtime by 25% through monitoring and optimization.</li>
+              <li>Set up secure VPN and remote access (TeamViewer, AnyDesk) for a distributed workforce.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Cloud and infrastructure as code</h3>
+            <ul class="chips"><li class="chip">AWS</li><li class="chip">Microsoft Azure</li><li class="chip">IBM Cloud</li><li class="chip">Terraform</li><li class="chip">Ansible</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Containers and version control</h3>
+            <ul class="chips"><li class="chip">Docker</li><li class="chip">Kubernetes (learning)</li><li class="chip">Git and GitHub</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Systems and networking</h3>
+            <ul class="chips"><li class="chip">Windows Server</li><li class="chip">Linux</li><li class="chip">TCP/IP</li><li class="chip">DNS</li><li class="chip">DHCP</li><li class="chip">VLANs</li><li class="chip">VPN</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Identity and Microsoft 365</h3>
+            <ul class="chips"><li class="chip">Active Directory</li><li class="chip">RBAC</li><li class="chip">Exchange Online</li><li class="chip">SharePoint</li><li class="chip">Teams</li><li class="chip">Intune</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Security</h3>
+            <ul class="chips"><li class="chip">Endpoint security</li><li class="chip">Incident troubleshooting</li><li class="chip">Cybersecurity fundamentals</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Support and service management</h3>
+            <ul class="chips"><li class="chip">ServiceNow</li><li class="chip">Jira</li><li class="chip">Zoho Remote</li><li class="chip">TeamViewer</li><li class="chip">AnyDesk</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications" aria-labelledby="certs-title">
+      <div class="wrap">
+        <h2 id="certs-title">Certifications</h2>
+        <div class="cert-grid">
+          <ul class="cert-list">
+            <li><span class="cert-name">Microsoft Azure Fundamentals (AZ-900)</span><span class="cert-year">2026</span></li>
+            <li><span class="cert-name">Microsoft Security, Compliance, and Identity Fundamentals (SC-900)</span></li>
+            <li><span class="cert-name">Microsoft AI Skill Fest</span><span class="cert-year">2026</span></li>
+            <li><span class="cert-name">Foundations of Cybersecurity, Google</span><span class="cert-year">2023</span></li>
+            <li><span class="cert-name">Networking Basics, Cisco</span><span class="cert-year">2023</span></li>
+            <li><span class="cert-name">Networks and Network Security, Cisco</span><span class="cert-year">2023</span></li>
+            <li><span class="cert-name">Cloud Core Essentials, IBM</span><span class="cert-year">2023</span></li>
+          </ul>
+          <aside class="study">
+            <h3>Studying now</h3>
+            <ul>
+              <li>Microsoft Azure Administrator (AZ-104)</li>
+              <li>Kubernetes</li>
+              <li>CompTIA A+</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-intro">
+          <h2 id="contact-title">Get in touch</h2>
+          <p>I'm open to remote and freelance or contract roles. Send me a message and I'll reply by email.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:durojayeesther090@gmail.com">durojayeesther090@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/esther-blessing-durojaye/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/durojayeesther090-rgb" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://drive.google.com/file/d/11Ybg-eXlyuJkWPxD9m0JP8z-ctsnvpep/view?usp=drive_link" target="_blank" rel="noopener">Résumé</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contact-form" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-subject">Subject</label>
+            <input id="f-subject" name="subject" type="text">
+          </div>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="6" minlength="10" required></textarea>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>© 2026 Esther Blessing Durojaye. Lagos, Nigeria.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
